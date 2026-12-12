@@ -5,8 +5,8 @@
 - Name: Gatchaman Official Site
 - Build shape: Content-led site (7 pages, user-requested scope)
 - Shape confirmation: Confirmed
-- Current KDBM Lite stage: Check
-- Current phase: Review Mirror complete — PASS
+- Current KDBM Lite stage: Shipped
+- Current phase: Complete — GitHub + Vercel live with proof
 - Current work card: `work-cards/04-final-qa.md` (this session's QA card)
 
 ## Completed work cards
@@ -62,6 +62,13 @@
 - Accessibility: skip links, focus-visible, ARIA on FAQ/nav, reduced-motion support on all pages.
 - Fix applied: characters.html intro no longer promises a non-existent "tap to expand" interaction.
 
+## Proof (Shipped)
+
+- GitHub repository: https://github.com/HINGWENYI/gatchaman-site (account HINGWENYI, branch main, commit fa75989)
+- Vercel live URL: https://gatchaman-site.vercel.app (project acme-9939/gatchaman-site, GitHub repo connected for future auto-deploys)
+- Live verification: all 7 pages + css + art assets return HTTP 200 on the production URL
+- Local verification: http://localhost:8412 (all pages 200)
+
 ## Next instruction for AI
 
-Content is complete per the Project Brief. Ship stage: if the learner replies `GitHub`, run `prompts/08-github-vercel-proof.md` — git init, commit, create repo, push, deploy to Vercel, capture proof. Accounts (GitHub/Vercel) still to be confirmed by the learner.
+The project is shipped and complete per the Version-One Success definition in project-brief.md. Any future changes: edit files, commit, push to origin/main — Vercel auto-deploys from the connected GitHub repository.
